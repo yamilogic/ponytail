@@ -28,6 +28,8 @@ from pathlib import Path
 
 from tasks import TASKS
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[2]
 RUNS_DIR = Path(__file__).resolve().parent / "runs"
 
